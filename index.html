@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Farhan Model School & College Kot Shakir</title>
+    <meta name="description"
+        content="Official Management and Configuration Portal for Al-Farhan Model School & College Kot Shakir.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-container">
+                    <img src="img/logo.png" alt="Al-Farhan College Logo" class="school-logo">
+                </div>
+                <h2>AL-FARHAN COLLEGE</h2>
+            </div>
+
+            <div class="sidebar-nav-container">
+                <!-- Segment Toggle -->
+                <div class="segment-tabs">
+                    <button class="segment-tab active" data-target="management-nav">Management</button>
+                    <button class="segment-tab" data-target="configuration-nav">Configuration</button>
+                </div>
+
+                <!-- Management Navigation -->
+                <nav id="management-nav" class="nav-menu active-nav">
+                    <ul>
+                        <li class="nav-item active" data-view="home-view">
+                            <i class="fa-solid fa-house"></i> Home
+                        </li>
+                        <li class="nav-group">
+                            <div class="nav-group-title"><i class="fa-solid fa-user-plus"></i> Admission <i
+                                    class="fa-solid fa-chevron-down toggle-icon"></i></div>
+                            <ul class="nav-submenu">
+                                <li class="nav-item" data-view="student-management-view">Student Management</li>
+                                <li class="nav-item">Create Fee Plan</li>
+                                <li class="nav-item">View/Edit Fee Plan</li>
+                                <li class="nav-item" data-view="generate-challan-view">Generate Challan</li>
+                                <li class="nav-item">Pay/Print Fee Challan</li>
+                            </ul>
+                        </li>
+                        <li class="nav-group">
+                            <div class="nav-group-title"><i class="fa-solid fa-boxes-stacked"></i> Extras <i
+                                    class="fa-solid fa-chevron-down toggle-icon"></i></div>
+                            <ul class="nav-submenu">
+                                <li class="nav-item" data-view="fee-reminder-view">Print Fee Reminder</li>
+                                <li class="nav-item">Batch Transfer/Promote</li>
+                                <li class="nav-item" data-view="print-certificates-view">Print Certificates</li>
+                                <li class="nav-item">Date Sheet</li>
+                            </ul>
+                        </li>
+                        <li class="nav-group">
+                            <div class="nav-group-title"><i class="fa-solid fa-chart-pie"></i> Finance <i
+                                    class="fa-solid fa-chevron-down toggle-icon"></i></div>
+                            <ul class="nav-submenu">
+                                <li class="nav-item">Accounting Period</li>
+                                <li class="nav-item">GL Groups</li>
+                                <li class="nav-item">GL Accounts</li>
+                                <li class="nav-item">Charts of Accounts</li>
+                            </ul>
+                        </li>
+                        <li class="nav-group">
+                            <div class="nav-group-title"><i class="fa-solid fa-clipboard-user"></i> Exam &
+                                Attendance <i class="fa-solid fa-chevron-down toggle-icon"></i></div>
+                            <ul class="nav-submenu">
+                                <li class="nav-item">Add Marks & SMS</li>
+                                <li class="nav-item">Update Marks & SMS</li>
+                                <li class="nav-item">View Marks & SMS</li>
+                                <li class="nav-item">Examination Report</li>
+                            </ul>
+                        </li>
+                        <li class="nav-group">
+                            <div class="nav-group-title"><i class="fa-solid fa-users-gear"></i> HRM <i
+                                    class="fa-solid fa-chevron-down toggle-icon"></i></div>
+                            <ul class="nav-submenu">
+                                <li class="nav-item">Manage Employees</li>
+                                <li class="nav-item">Manage Time In/Out</li>
+                                <li class="nav-item">Assign Classes</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Configuration Navigation -->
+                <nav id="configuration-nav" class="nav-menu">
+                    <ul>
+                        <li class="nav-group">
+                            <div class="nav-group-title"><i class="fa-solid fa-server"></i> Core <i
+                                    class="fa-solid fa-chevron-down toggle-icon"></i></div>
+                            <ul class="nav-submenu">
+                                <li class="nav-item">City</li>
+                                <li class="nav-item">Campus Classes</li>
+                                <li class="nav-item">Manage Sections</li>
+                                <li class="nav-item">Sessions</li>
+                            </ul>
+                        </li>
+                        <li class="nav-group">
+                            <div class="nav-group-title"><i class="fa-solid fa-gear"></i> Admission Setting <i
+                                    class="fa-solid fa-chevron-down toggle-icon"></i></div>
+                            <ul class="nav-submenu">
+                                <li class="nav-item">Guardian Relation</li>
+                                <li class="nav-item">Gender</li>
+                                <li class="nav-item">Manage Nationality</li>
+                                <li class="nav-item">Manage Religion</li>
+                            </ul>
+                        </li>
+                        <li class="nav-group">
+                            <div class="nav-group-title"><i class="fa-solid fa-book"></i> Exam <i
+                                    class="fa-solid fa-chevron-down toggle-icon"></i></div>
+                            <ul class="nav-submenu">
+                                <li class="nav-item">Subjects Group</li>
+                                <li class="nav-item">Subjects</li>
+                                <li class="nav-item">Subjects in Classes</li>
+                                <li class="nav-item">Test Type</li>
+                                <li class="nav-item">Manage Shifts</li>
+                                <li class="nav-item">SMS Template</li>
+                            </ul>
+                        </li>
+                        <li class="nav-group">
+                            <div class="nav-group-title"><i class="fa-solid fa-id-badge"></i> HRM <i
+                                    class="fa-solid fa-chevron-down toggle-icon"></i></div>
+                            <ul class="nav-submenu">
+                                <li class="nav-item">Apply Form Customization</li>
+                                <li class="nav-item">Manage Print Templates</li>
+                            </ul>
+                        </li>
+                        <li class="nav-group">
+                            <div class="nav-group-title"><i class="fa-solid fa-shield-halved"></i> Admin <i
+                                    class="fa-solid fa-chevron-down toggle-icon"></i></div>
+                            <ul class="nav-submenu">
+                                <li class="nav-item">User & Privileges</li>
+                                <li class="nav-item">SMS Gateway Setting</li>
+                                <li class="nav-item">Manage Certificate</li>
+                                <li class="nav-item">User Logging</li>
+                                <li class="nav-item">WhatsApp Service</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <img src="https://ui-avatars.com/api/?name=Admin+User&background=0D8ABC&color=fff" alt="Admin"
+                        class="avatar">
+                    <div class="user-details">
+                        <span class="user-name">Admin User</span>
+                        <span class="user-role">Super Administrator</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="header-left">
+                    <button class="menu-toggle" id="menu-toggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <h1 class="page-title" id="page-title">Dashboard</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-bar">
+                        <i class="fa-solid fa-search"></i>
+                        <input type="text" placeholder="Search across portal...">
+                    </div>
+                    <div class="header-actions">
+                        <button class="action-btn notification-btn">
+                            <i class="fa-regular fa-bell"></i>
+                            <span class="badge">3</span>
+                        </button>
+                        <button class="action-btn"
+                            onclick="document.querySelector('.segment-tab[data-target=\'configuration-nav\']').click();">
+                            <i class="fa-solid fa-gear"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dynamic Views Container -->
+            <div class="content-scroll">
+
+                <!-- View: Home -->
+                <section id="home-view" class="view-section active-view">
+                    <div class="welcome-banner glass-panel">
+                        <div class="welcome-text">
+                            <h2>Welcome back to AL-FARHAN COLLEGE</h2>
+                            <p>Here is what's happening at Al-Farhan Model School & College Kot Shakir today.</p>
+                        </div>
+                        <div class="welcome-illustration">
+                            <!-- Illustration Placeholder -->
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-stats grid-4">
+                        <div class="stat-card glass-panel">
+                            <div class="stat-icon st-blue"><i class="fa-solid fa-users"></i></div>
+                            <div class="stat-info">
+                                <h3>Total Students</h3>
+                                <div class="stat-value">1,452</div>
+                                <div class="stat-trend positive"><i class="fa-solid fa-arrow-trend-up"></i> +5.2%</div>
+                            </div>
+                        </div>
+                        <div class="stat-card glass-panel">
+                            <div class="stat-icon st-purple"><i class="fa-solid fa-chalkboard-user"></i></div>
+                            <div class="stat-info">
+                                <h3>Total Staff</h3>
+                                <div class="stat-value">84</div>
+                                <div class="stat-trend neutral"><i class="fa-solid fa-minus"></i> 0%</div>
+                            </div>
+                        </div>
+                        <div class="stat-card glass-panel">
+                            <div class="stat-icon st-green"><i class="fa-solid fa-wallet"></i></div>
+                            <div class="stat-info">
+                                <h3>Revenue This Month</h3>
+                                <div class="stat-value">PKR 2.4M</div>
+                                <div class="stat-trend positive"><i class="fa-solid fa-arrow-trend-up"></i> +12%</div>
+                            </div>
+                        </div>
+                        <div class="stat-card glass-panel">
+                            <div class="stat-icon st-orange"><i class="fa-solid fa-calendar-check"></i></div>
+                            <div class="stat-info">
+                                <h3>Avg Attendance</h3>
+                                <div class="stat-value">94%</div>
+                                <div class="stat-trend negative"><i class="fa-solid fa-arrow-trend-down"></i> -1.5%
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-layout">
+                        <div class="recent-activity glass-panel">
+                            <div class="panel-header">
+                                <h3>Recent Admissions</h3>
+                                <button class="btn-text">View All</button>
+                            </div>
+                            <div class="table-responsive">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>ID</th>
+                                            <th>Student Name</th>
+                                            <th>Class</th>
+                                            <th>Date</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>#ST-889</td>
+                                            <td>Ali Raza</td>
+                                            <td>Grade 9</td>
+                                            <td>Oct 24, 2023</td>
+                                            <td><span class="badge-status status-active">Enrolled</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ST-890</td>
+                                            <td>Fatima Noor</td>
+                                            <td>Grade 7</td>
+                                            <td>Oct 23, 2023</td>
+                                            <td><span class="badge-status status-pending">Pending</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ST-891</td>
+                                            <td>Zainab Ahmed</td>
+                                            <td>Grade 10</td>
+                                            <td>Oct 22, 2023</td>
+                                            <td><span class="badge-status status-active">Enrolled</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ST-892</td>
+                                            <td>Mohammad Abdullah</td>
+                                            <td>FSc Pre-Med</td>
+                                            <td>Oct 20, 2023</td>
+                                            <td><span class="badge-status status-active">Enrolled</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="quick-actions glass-panel">
+                            <div class="panel-header">
+                                <h3>Quick Actions</h3>
+                            </div>
+                            <div class="action-grid">
+                                <button class="quick-btn" data-view="new-admission-view"><i
+                                        class="fa-solid fa-user-plus"></i> New Admission</button>
+                                <button class="quick-btn" data-view="generate-challan-view"><i
+                                        class="fa-solid fa-money-check-dollar"></i> Generate
+                                    Challan</button>
+                                <button class="quick-btn"><i class="fa-solid fa-comment-sms"></i> Send SMS
+                                    Blast</button>
+                                <button class="quick-btn" data-view="print-certificates-view"><i
+                                        class="fa-solid fa-file-invoice"></i> Print
+                                    Certificates</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- View: New Admission Form -->
+                <section id="new-admission-view" class="view-section">
+                    <div class="page-header">
+                        <div class="ph-left">
+                            <h2>New Student Admission</h2>
+                            <p>Enter the details below to register a new student to Al-Farhan College.</p>
+                        </div>
+                    </div>
+                    <div class="glass-panel">
+                        <form class="admission-form">
+                            <!-- Student Details -->
+                            <h3 class="form-section-title"><i class="fa-solid fa-user-graduate"></i> Student Information
+                            </h3>
+                            <div class="form-grid">
+                                <div class="form-group-full">
+                                    <label>Full Name <span class="required">*</span></label>
+                                    <input type="text" class="form-control" placeholder="e.g. Ali Raza" required>
+                                </div>
+                                <div class="form-group-full">
+                                    <label>Date of Birth <span class="required">*</span></label>
+                                    <input type="date" class="form-control" required>
+                                </div>
+                                <div class="form-group-full">
+                                    <label>Gender <span class="required">*</span></label>
+                                    <select class="form-control" required>
+                                        <option value="">Select Gender</option>
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                    </select>
+                                </div>
+                                <div class="form-group-full">
+                                    <label>B-Form / CNIC Number</label>
+                                    <input type="text" class="form-control" placeholder="00000-0000000-0">
+                                </div>
+                            </div>
+
+                            <!-- Academic Details -->
+                            <h3 class="form-section-title"><i class="fa-solid fa-book-open-reader"></i> Academic Details
+                            </h3>
+                            <div class="form-grid">
+                                <div class="form-group-full">
+                                    <label>Admission Class <span class="required">*</span></label>
+                                    <select class="form-control" required>
+                                        <option value="">Select Class</option>
+                                        <option value="grade-9">Grade 9</option>
+                                        <option value="grade-10">Grade 10</option>
+                                        <option value="fsc-pre-med">FSc Pre-Medical</option>
+                                        <option value="fsc-pre-eng">FSc Pre-Engineering</option>
+                                        <option value="ics">ICS</option>
+                                    </select>
+                                </div>
+                                <div class="form-group-full">
+                                    <label>Previous School (Optional)</label>
+                                    <input type="text" class="form-control" placeholder="School Name">
+                                </div>
+                            </div>
+
+                            <!-- Guardian Details -->
+                            <h3 class="form-section-title"><i class="fa-solid fa-users"></i> Guardian Information</h3>
+                            <div class="form-grid">
+                                <div class="form-group-full">
+                                    <label>Father/Guardian Name <span class="required">*</span></label>
+                                    <input type="text" class="form-control" placeholder="Guardian Name" required>
+                                </div>
+                                <div class="form-group-full">
+                                    <label>Mobile Number <span class="required">*</span></label>
+                                    <input type="tel" class="form-control" placeholder="03xx-xxxxxxx" required>
+                                </div>
+                                <div class="form-group-address" style="grid-column: 1 / -1;">
+                                    <label>Home Address <span class="required">*</span></label>
+                                    <textarea class="form-control" rows="3" placeholder="Complete residential address"
+                                        required></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Buttons -->
+                            <div class="form-actions"
+                                style="margin-top: 24px; display: flex; gap: 16px; justify-content: flex-end;">
+                                <button type="reset" class="btn-secondary">Reset Form</button>
+                                <button type="button" class="btn-primary"
+                                    onclick="alert('Admission form submitted successfully for processing!'); window.activateView('home-view', 'Dashboard');">
+                                    <i class="fa-solid fa-check"></i> Submit Admission
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- View: Student Management -->
+                <section id="student-management-view" class="view-section">
+                    <div class="page-header">
+                        <div class="ph-left">
+                            <h2>Student Management</h2>
+                            <p>Maintain and update student records and basic details.</p>
+                        </div>
+                        <div class="ph-right">
+                            <button class="btn-primary"><i class="fa-solid fa-plus"></i> Add New Student</button>
+                        </div>
+                    </div>
+
+                    <div class="filters-bar glass-panel">
+                        <div class="filter-controls">
+                            <div class="form-group">
+                                <label>Campus</label>
+                                <select class="form-control">
+                                    <option>Main Campus</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Class</label>
+                                <select class="form-control">
+                                    <option>Select Class</option>
+                                    <option>Grade 9</option>
+                                    <option>Grade 10</option>
+                                    <option>FSc</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Section</label>
+                                <select class="form-control">
+                                    <option>Select Section</option>
+                                    <option>A</option>
+                                    <option>B</option>
+                                </select>
+                            </div>
+                            <div class="form-group search-filter">
+                                <label>Search</label>
+                                <input type="text" class="form-control" placeholder="Name or Roll No...">
+                            </div>
+                        </div>
+                        <div class="filter-actions">
+                            <button class="btn-secondary">Reset Filters</button>
+                            <button class="btn-primary">Apply Filters</button>
+                        </div>
+                    </div>
+
+                    <div class="table-container glass-panel">
+                        <div class="table-responsive">
+                            <table class="data-table structured-table">
+                                <thead>
+                                    <tr>
+                                        <th>Roll No</th>
+                                        <th>Student Details</th>
+                                        <th>Guardian Info</th>
+                                        <th>Class/Sec</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="st-id">1001</td>
+                                        <td>
+                                            <div class="person-cell">
+                                                <div class="pc-avatar">AR</div>
+                                                <div class="pc-info">
+                                                    <strong>Ali Raza</strong>
+                                                    <span>Male | DOB: 12-04-2008</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="pc-info">
+                                                <strong>Tariq Mehmood</strong>
+                                                <span>0300-1234567</span>
+                                            </div>
+                                        </td>
+                                        <td>Grade 9 - A</td>
+                                        <td><span class="badge-status status-active">Active</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="btn-icon" title="View"><i
+                                                        class="fa-solid fa-eye"></i></button>
+                                                <button class="btn-icon" title="Edit"><i
+                                                        class="fa-solid fa-pen-to-square"></i></button>
+                                                <button class="btn-icon danger" title="Delete"><i
+                                                        class="fa-solid fa-trash"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="st-id">1002</td>
+                                        <td>
+                                            <div class="person-cell">
+                                                <div class="pc-avatar bg-pink">FN</div>
+                                                <div class="pc-info">
+                                                    <strong>Fatima Noor</strong>
+                                                    <span>Female | DOB: 05-11-2007</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="pc-info">
+                                                <strong>Ahmed Hassan</strong>
+                                                <span>0301-9876543</span>
+                                            </div>
+                                        </td>
+                                        <td>Grade 10 - B</td>
+                                        <td><span class="badge-status status-active">Active</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="btn-icon" title="View"><i
+                                                        class="fa-solid fa-eye"></i></button>
+                                                <button class="btn-icon" title="Edit"><i
+                                                        class="fa-solid fa-pen-to-square"></i></button>
+                                                <button class="btn-icon danger" title="Delete"><i
+                                                        class="fa-solid fa-trash"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="pagination">
+                            <button class="page-btn disabled"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button class="page-btn active">1</button>
+                            <button class="page-btn">2</button>
+                            <button class="page-btn">3</button>
+                            <button class="page-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- View: Generate Challan Form -->
+                <section id="generate-challan-view" class="view-section">
+                    <div class="page-header no-print">
+                        <div class="ph-left">
+                            <h2>Generate Fee Challan</h2>
+                            <p>Editable Fee Challan Template. Changes automatically sync across all copies.</p>
+                        </div>
+                        <div class="ph-right">
+                            <button class="btn-primary" onclick="window.print()"><i class="fa-solid fa-print"></i> Print
+                                Challan</button>
+                        </div>
+                    </div>
+
+                    <div class="challan-wrapper glass-panel">
+                        <div class="challan-print-area">
+                            <!-- Copy 1: Bank Copy -->
+                            <div class="challan-copy">
+                                <div class="c-header">
+                                    <div class="c-logo">
+                                        <img src="img/logo.png" alt="Logo" class="school-logo">
+                                    </div>
+                                    <div class="c-school-info">
+                                        <h4>AL-FARHAN COLLEGE</h4>
+                                        <p>Kot Shakir</p>
+                                    </div>
+                                </div>
+                                <div class="c-copy-title">Bank Copy</div>
+                                <div class="c-details">
+                                    <div class="c-row"><label>Month</label><input type="month"
+                                            class="sync-input c-month" data-sync="month"></div>
+                                    <div class="c-row"><label>Due Date</label><input type="date"
+                                            class="sync-input c-date" data-sync="date"></div>
+                                    <div class="c-row"><label>Roll No</label><input type="text" class="sync-input"
+                                            data-sync="roll" placeholder="..."></div>
+                                    <div class="c-row"><label>Name</label><input type="text" class="sync-input"
+                                            data-sync="name" placeholder="..."></div>
+                                    <div class="c-row"><label>Class</label><input type="text" class="sync-input"
+                                            data-sync="class" placeholder="..."></div>
+                                    <div class="c-row"><label>Section</label><input type="text" class="sync-input"
+                                            data-sync="section" placeholder="..."></div>
+                                </div>
+                                <table class="c-fee-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Description</th>
+                                            <th>Amount (PKR)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Tuition Fee</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="tuition"
+                                                    value="0" min="0"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Admission Fee</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="admission"
+                                                    value="0" min="0"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Exam Fee</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="exam" value="0"
+                                                    min="0"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Arrears</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="arrears"
+                                                    value="0" min="0"></td>
+                                        </tr>
+                                        <tr class="c-total-row">
+                                            <td>Total Payable</td>
+                                            <td><input type="number" class="sync-input c-total" data-sync="total"
+                                                    readonly value="0"></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <div class="c-signatures">
+                                    <div class="c-sign"><span>Cashier</span></div>
+                                    <div class="c-sign"><span>Depositor</span></div>
+                                </div>
+                            </div>
+
+                            <!-- Copy 2: School Copy -->
+                            <div class="challan-copy">
+                                <div class="c-header">
+                                    <div class="c-logo">
+                                        <img src="img/logo.png" alt="Logo" class="school-logo">
+                                    </div>
+                                    <div class="c-school-info">
+                                        <h4>AL-FARHAN COLLEGE</h4>
+                                        <p>Kot Shakir</p>
+                                    </div>
+                                </div>
+                                <div class="c-copy-title">School Copy</div>
+                                <div class="c-details">
+                                    <div class="c-row"><label>Month</label><input type="month"
+                                            class="sync-input c-month" data-sync="month"></div>
+                                    <div class="c-row"><label>Due Date</label><input type="date"
+                                            class="sync-input c-date" data-sync="date"></div>
+                                    <div class="c-row"><label>Roll No</label><input type="text" class="sync-input"
+                                            data-sync="roll" placeholder="..."></div>
+                                    <div class="c-row"><label>Name</label><input type="text" class="sync-input"
+                                            data-sync="name" placeholder="..."></div>
+                                    <div class="c-row"><label>Class</label><input type="text" class="sync-input"
+                                            data-sync="class" placeholder="..."></div>
+                                    <div class="c-row"><label>Section</label><input type="text" class="sync-input"
+                                            data-sync="section" placeholder="..."></div>
+                                </div>
+                                <table class="c-fee-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Description</th>
+                                            <th>Amount (PKR)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Tuition Fee</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="tuition"
+                                                    value="0" min="0"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Admission Fee</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="admission"
+                                                    value="0" min="0"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Exam Fee</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="exam" value="0"
+                                                    min="0"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Arrears</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="arrears"
+                                                    value="0" min="0"></td>
+                                        </tr>
+                                        <tr class="c-total-row">
+                                            <td>Total Payable</td>
+                                            <td><input type="number" class="sync-input c-total" data-sync="total"
+                                                    readonly value="0"></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <div class="c-signatures">
+                                    <div class="c-sign"><span>Cashier</span></div>
+                                    <div class="c-sign"><span>Depositor</span></div>
+                                </div>
+                            </div>
+
+                            <!-- Copy 3: Student Copy -->
+                            <div class="challan-copy">
+                                <div class="c-header">
+                                    <div class="c-logo">
+                                        <img src="img/logo.png" alt="Logo" class="school-logo">
+                                    </div>
+                                    <div class="c-school-info">
+                                        <h4>AL-FARHAN COLLEGE</h4>
+                                        <p>Kot Shakir</p>
+                                    </div>
+                                </div>
+                                <div class="c-copy-title">Student Copy</div>
+                                <div class="c-details">
+                                    <div class="c-row"><label>Month</label><input type="month"
+                                            class="sync-input c-month" data-sync="month"></div>
+                                    <div class="c-row"><label>Due Date</label><input type="date"
+                                            class="sync-input c-date" data-sync="date"></div>
+                                    <div class="c-row"><label>Roll No</label><input type="text" class="sync-input"
+                                            data-sync="roll" placeholder="..."></div>
+                                    <div class="c-row"><label>Name</label><input type="text" class="sync-input"
+                                            data-sync="name" placeholder="..."></div>
+                                    <div class="c-row"><label>Class</label><input type="text" class="sync-input"
+                                            data-sync="class" placeholder="..."></div>
+                                    <div class="c-row"><label>Section</label><input type="text" class="sync-input"
+                                            data-sync="section" placeholder="..."></div>
+                                </div>
+                                <table class="c-fee-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Description</th>
+                                            <th>Amount (PKR)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Tuition Fee</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="tuition"
+                                                    value="0" min="0"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Admission Fee</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="admission"
+                                                    value="0" min="0"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Exam Fee</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="exam" value="0"
+                                                    min="0"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Arrears</td>
+                                            <td><input type="number" class="sync-input c-amt" data-sync="arrears"
+                                                    value="0" min="0"></td>
+                                        </tr>
+                                        <tr class="c-total-row">
+                                            <td>Total Payable</td>
+                                            <td><input type="number" class="sync-input c-total" data-sync="total"
+                                                    readonly value="0"></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <div class="c-signatures">
+                                    <div class="c-sign"><span>Cashier</span></div>
+                                    <div class="c-sign"><span>Depositor</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- View: Print Certificates (ID Card, Leaving Cert, Result Sheet) -->
+                <section id="print-certificates-view" class="view-section">
+                    <div class="page-header no-print">
+                        <div class="ph-left">
+                            <h2>Print Templates Studio</h2>
+                            <p>Editable print templates for ID Card, Leaving Certificate, and Result Sheet.</p>
+                        </div>
+                        <div class="ph-right">
+                            <button class="btn-primary" onclick="window.print()"><i class="fa-solid fa-print"></i> Print
+                                View</button>
+                        </div>
+                    </div>
+
+                    <div class="certificates-grid">
+
+                        <!-- 1. Student ID Card Template -->
+                        <div class="glass-panel cert-card-wrapper">
+                            <h3 class="form-section-title no-print"><i class="fa-solid fa-id-card"></i> Student ID Card
+                            </h3>
+                            <div class="id-card-template">
+                                <div class="id-header">
+                                    <img src="img/logo.png" alt="Logo" class="id-logo">
+                                    <div class="id-school-info">
+                                        <h4>AL-FARHAN COLLEGE</h4>
+                                        <span>Kot Shakir</span>
+                                    </div>
+                                </div>
+                                <div class="id-student-photo-placeholder">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+                                <div class="id-details">
+                                    <div class="id-row"><span>Name:</span> <input type="text" class="cert-input"
+                                            placeholder="Ali Raza"></div>
+                                    <div class="id-row"><span>Roll No:</span> <input type="text" class="cert-input"
+                                            placeholder="1024"></div>
+                                    <div class="id-row"><span>Class/Sec:</span> <input type="text" class="cert-input"
+                                            placeholder="Grade 9 - A"></div>
+                                    <div class="id-row"><span>DOB:</span> <input type="text" class="cert-input"
+                                            placeholder="12-04-2008"></div>
+                                </div>
+                                <div class="id-footer">
+                                    Student ID Card (Valid Till 2026)
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2. Leaving Certificate Template -->
+                        <div class="glass-panel cert-card-wrapper" style="grid-column: 1 / -1;">
+                            <h3 class="form-section-title no-print"><i class="fa-solid fa-file-signature"></i> School
+                                Leaving Certificate</h3>
+                            <div class="leaving-cert-template">
+                                <div class="cert-header">
+                                    <img src="img/logo.png" alt="Logo" class="cert-header-logo">
+                                    <div class="cert-header-text">
+                                        <h1>AL-FARHAN MODEL SCHOOL & COLLEGE</h1>
+                                        <p>Kot Shakir | Affiliated with BISE</p>
+                                    </div>
+                                </div>
+                                <div class="cert-title">SCHOOL LEAVING CERTIFICATE</div>
+                                <div class="cert-body">
+                                    <p>This is to certify that <input type="text" class="cert-input inline-input"
+                                            placeholder="Student Name" style="width: 250px;">
+                                        son/daughter of <input type="text" class="cert-input inline-input"
+                                            placeholder="Father's Name" style="width: 250px;">
+                                        was a regular student of this institution from <input type="month"
+                                            class="cert-input inline-input"> to <input type="month"
+                                            class="cert-input inline-input">.</p>
+
+                                    <p>His/her date of birth according to the school admission register is <input
+                                            type="date" class="cert-input inline-input">.</p>
+
+                                    <p>He/she has passed / failed in the <input type="text"
+                                            class="cert-input inline-input" placeholder="Class Name"
+                                            style="width: 150px;"> class examination held in <input type="month"
+                                            class="cert-input inline-input">.</p>
+
+                                    <p>His/her character and conduct during the stay at school remained <select
+                                            class="cert-input inline-input">
+                                            <option>Excellent</option>
+                                            <option>Good</option>
+                                            <option>Satisfactory</option>
+                                            <option>Unsatisfactory</option>
+                                        </select>.</p>
+                                </div>
+                                <div class="cert-signatures">
+                                    <div class="cert-sign">Class Teacher</div>
+                                    <div class="cert-sign">Clerk</div>
+                                    <div class="cert-sign">Principal</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Result Sheet Component Overview -->
+                        <div class="glass-panel cert-card-wrapper" style="grid-column: 1 / -1; margin-top: 20px;">
+                            <h3 class="form-section-title no-print"><i class="fa-solid fa-ranking-star"></i> Result
+                                Sheet / Marksheet</h3>
+                            <div class="result-sheet-template">
+                                <div class="cert-header">
+                                    <div class="cert-header-text" style="width: 100%; text-align: center;">
+                                        <h2 style="color: var(--primary);">AL-FARHAN COLLEGE</h2>
+                                        <p>Result Intimation - Term Examination</p>
+                                    </div>
+                                </div>
+                                <div class="result-info-grid">
+                                    <div><strong>Name:</strong> <input type="text" class="cert-input"
+                                            placeholder="Student Name" style="width: 70%;"></div>
+                                    <div><strong>Class:</strong> <input type="text" class="cert-input"
+                                            placeholder="Grade/Class" style="width: 70%;"></div>
+                                    <div><strong>Father Name:</strong> <input type="text" class="cert-input"
+                                            placeholder="Guardian Name" style="width: 60%;"></div>
+                                    <div><strong>Roll No:</strong> <input type="text" class="cert-input"
+                                            placeholder="Roll No" style="width: 70%;"></div>
+                                </div>
+
+                                <table class="result-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Subject</th>
+                                            <th>Total Marks</th>
+                                            <th>Passing Marks</th>
+                                            <th>Marks Obtained</th>
+                                            <th>Grade/Remarks</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><input type="text" class="cert-input tr-input" value="English"></td>
+                                            <td><input type="number" class="cert-input tr-input tr-total" value="100">
+                                            </td>
+                                            <td><input type="number" class="cert-input tr-input" value="33"></td>
+                                            <td><input type="number" class="cert-input tr-input tr-obt" value="0"></td>
+                                            <td><input type="text" class="cert-input tr-input"></td>
+                                        </tr>
+                                        <tr>
+                                            <td><input type="text" class="cert-input tr-input" value="Urdu"></td>
+                                            <td><input type="number" class="cert-input tr-input tr-total" value="100">
+                                            </td>
+                                            <td><input type="number" class="cert-input tr-input" value="33"></td>
+                                            <td><input type="number" class="cert-input tr-input tr-obt" value="0"></td>
+                                            <td><input type="text" class="cert-input tr-input"></td>
+                                        </tr>
+                                        <tr>
+                                            <td><input type="text" class="cert-input tr-input" value="Mathematics"></td>
+                                            <td><input type="number" class="cert-input tr-input tr-total" value="100">
+                                            </td>
+                                            <td><input type="number" class="cert-input tr-input" value="33"></td>
+                                            <td><input type="number" class="cert-input tr-input tr-obt" value="0"></td>
+                                            <td><input type="text" class="cert-input tr-input"></td>
+                                        </tr>
+                                        <tr>
+                                            <td><input type="text" class="cert-input tr-input" value="Science"></td>
+                                            <td><input type="number" class="cert-input tr-input tr-total" value="100">
+                                            </td>
+                                            <td><input type="number" class="cert-input tr-input" value="33"></td>
+                                            <td><input type="number" class="cert-input tr-input tr-obt" value="0"></td>
+                                            <td><input type="text" class="cert-input tr-input"></td>
+                                        </tr>
+                                        <tr>
+                                            <td><input type="text" class="cert-input tr-input" value="Islamiat"></td>
+                                            <td><input type="number" class="cert-input tr-input tr-total" value="50">
+                                            </td>
+                                            <td><input type="number" class="cert-input tr-input" value="17"></td>
+                                            <td><input type="number" class="cert-input tr-input tr-obt" value="0"></td>
+                                            <td><input type="text" class="cert-input tr-input"></td>
+                                        </tr>
+                                    </tbody>
+                                    <tfoot>
+                                        <tr>
+                                            <th colspan="1" style="text-align: right;">Grand Total:</th>
+                                            <th><input type="text" class="cert-input tr-input" id="res-grand-total"
+                                                    readonly value="450"></th>
+                                            <th></th>
+                                            <th><input type="text" class="cert-input tr-input" id="res-obt-total"
+                                                    readonly value="0"></th>
+                                            <th><input type="text" class="cert-input tr-input" id="res-percentage"
+                                                    readonly value="0%"></th>
+                                        </tr>
+                                    </tfoot>
+                                </table>
+
+                                <div class="result-footer">
+                                    <div><strong>Status:</strong> <select class="cert-input">
+                                            <option>PASS</option>
+                                            <option>FAIL</option>
+                                            <option>PROMOTED</option>
+                                        </select></div>
+                                    <div class="cert-sign">Principal Signature</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+            </div>
+            </section>
+
+            <!-- View: Fee Reminder Template -->
+            <section id="fee-reminder-view" class="view-section">
+                <div class="page-header no-print">
+                    <div class="ph-left">
+                        <h2>Fee Reminder Template</h2>
+                        <p>Generate and print fee reminder notices for students.</p>
+                    </div>
+                    <div class="ph-right">
+                        <button class="btn-primary" onclick="window.print()"><i class="fa-solid fa-print"></i> Print
+                            Reminder</button>
+                    </div>
+                </div>
+
+                <div class="glass-panel reminder-wrapper cert-card-wrapper" style="max-width: 800px; margin: 0 auto;">
+                    <div class="reminder-template">
+                        <div class="cert-header">
+                            <img src="img/logo.png" alt="Logo" class="cert-header-logo">
+                            <div class="cert-header-text" style="text-align: center; width: 100%;">
+                                <h1 style="color: var(--primary);">AL-FARHAN MODEL SCHOOL & COLLEGE</h1>
+                                <p>Kot Shakir</p>
+                            </div>
+                        </div>
+
+                        <div class="reminder-title">FEE REMINDER NOTICE</div>
+
+                        <div class="reminder-date-row">
+                            <strong>Date: </strong> <input type="date" class="cert-input inline-input">
+                        </div>
+
+                        <div class="reminder-body">
+                            <p><strong>Respected Parents / Guardians,</strong></p>
+                            <p style="margin-top: 15px;">This is to kindly remind you that the school fee for your child
+                                <input type="text" class="cert-input inline-input" placeholder="Student Name"
+                                    style="width: 250px;"> studying in class <input type="text"
+                                    class="cert-input inline-input" placeholder="Class Name" style="width: 150px;"> is
+                                currently pending for the month(s) of <input type="text" class="cert-input inline-input"
+                                    placeholder="Month(s)" style="width: 200px;">.</p>
+
+                            <p style="margin-top: 15px;">The total outstanding amount is <strong>Rs. <input
+                                        type="number" class="cert-input inline-input" placeholder="Amount"
+                                        style="width: 120px;">/-</strong>.</p>
+
+                            <p style="margin-top: 15px;">We request you to kindly clear the dues by <input type="date"
+                                    class="cert-input inline-input"> to avoid any late payment charges or inconvenience
+                                in your child's continuous education.</p>
+
+                            <p style="margin-top: 15px;">Kindly ignore this notice if the fee has already been paid.</p>
+
+                            <p style="margin-top: 30px;"><strong>Thank You,</strong></p>
+                        </div>
+
+                        <div class="cert-signatures" style="margin-top: 60px;">
+                            <div class="cert-sign">Accountant</div>
+                            <div class="cert-sign">Principal</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- View: Generic Prototype Wrapper for other tabs -->
+            <section id="generic-view" class="view-section">
+                <div class="empty-state">
+                    <div class="empty-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h2>Section Under Construction</h2>
+                    <p>This module is part of the extensive management system and is currently being built.</p>
+                    <button class="btn-primary"
+                        onclick="window.activateItem(document.querySelector('[data-view=home-view]'))">Back to
+                        Home</button>
+                </div>
+            </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Al-Farhan Model School & College Kot Shakir. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Support</a>
+                <a href="#">Documentation</a>
+                <a href="#">System Updates</a>
+            </div>
+        </div>
+    </footer>
+    </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
